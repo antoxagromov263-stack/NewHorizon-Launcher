@@ -62,13 +62,13 @@ class MainActivity : Activity() {
             setHintTextColor(Color.GRAY)
             setPadding(dp(14), 0, dp(14), 0)
             setBackgroundColor(Color.rgb(27, 38, 55))
-            setText(prefs.getString("address", "") ?: "")
+            setText(prefs.getString("address", "178.130.53.97") ?: "178.130.53.97")
         }
         root.addView(address, fieldParams())
 
         root.addView(label("ПОРТ"))
         port = EditText(this).apply {
-            hint = "7777"
+            hint = "2917"
             setSingleLine(true)
             inputType = android.text.InputType.TYPE_CLASS_NUMBER
             textSize = 16f
@@ -76,7 +76,7 @@ class MainActivity : Activity() {
             setHintTextColor(Color.GRAY)
             setPadding(dp(14), 0, dp(14), 0)
             setBackgroundColor(Color.rgb(27, 38, 55))
-            setText(prefs.getString("port", "7777") ?: "7777")
+            setText(prefs.getString("port", "2917") ?: "2917")
         }
         root.addView(port, fieldParams())
 
